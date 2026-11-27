@@ -10,13 +10,19 @@
 	],
 	"schedule": [
 		[
-			"11/26/2026", "FPS",
-			"MOUSE: P.I. For Hire - Part 7"
+			"12/3/2026", "Programming",
+			"Building an Instant Messenger from Scratch --speedrun --noai",
+			"(for no reason whatsoever)<br><b>The stream will begin one hour earlier (because I have duties at 6pm)</b>"
 		],
 		[
-			"12/3/2026", "Programming",
-			"Building an Instant Messenger from Scratch",
-			"--speedrun --noai<br>(for no reason whatsoever)"
+			"12/10/2026", "FPS",
+			"MOUSE: P.I. For Hire - Part 8",
+			"Last stream before winter break"
+		],
+		[
+			"12/17/2026", "Nothing",
+			"I have exams",
+			"Regular streaming will resume in the middle of February"
 		]
 	]
 }
