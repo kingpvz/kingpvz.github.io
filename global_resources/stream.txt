@@ -6,14 +6,10 @@
 	},
 	"coming": [
 		["Endacopia", "Adventure"],
-		["Vampire Survivors", "RPG"]
+		["Vampire Survivors", "RPG"],
+		["(if i ever find the motivation again) Building an Instant Messenger from Scratch --speedrun --noai", "Programming"]
 	],
 	"schedule": [
-		[
-			"12/3/2026", "Programming",
-			"Building an Instant Messenger from Scratch --speedrun --noai",
-			"(for no reason whatsoever)<br><b>The stream will begin two hours earlier (because I have duties later)</b>"
-		],
 		[
 			"12/10/2026", "FPS",
 			"MOUSE: P.I. For Hire - Part 8",
