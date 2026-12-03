@@ -12,7 +12,7 @@
 		[
 			"12/3/2026", "Programming",
 			"Building an Instant Messenger from Scratch --speedrun --noai",
-			"(for no reason whatsoever)<br><b>The stream will begin one hour earlier (because I have duties at 6pm)</b>"
+			"(for no reason whatsoever)<br><b>The stream will begin two hours earlier (because I have duties later)</b>"
 		],
 		[
 			"12/10/2026", "FPS",
