@@ -22,7 +22,7 @@
 		[
 			"12/17/2026", "Nothing",
 			"I have exams",
-			"Regular streaming will resume in the middle of February"
+			"Regular streaming will resume in the middle of February, but expect a stream or two in January as well, since I need to wind down during exams."
 		]
 	]
 }
