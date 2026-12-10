@@ -5,24 +5,15 @@
 		"schedule": ["WHEN:date(mm/dd/yyyy)", "GENRE:string", "TITLE:string", "NOTES:string=''"]
 	},
 	"coming": [
+		["MOUSE: PI For Hire", "FPS"],
 		["Endacopia", "Adventure"],
 		["Vampire Survivors", "RPG"]
 	],
 	"schedule": [
 		[
-			"12/3/2026", "Programming",
-			"Building an Instant Messenger from Scratch --speedrun --noai",
-			"(for no reason whatsoever)<br><b>The stream will begin two hours earlier (because I have duties later)</b>"
-		],
-		[
-			"12/10/2026", "FPS",
-			"MOUSE: P.I. For Hire - Part 8",
-			"Last stream before winter break"
-		],
-		[
 			"12/17/2026", "Nothing",
 			"I have exams",
-			"Regular streaming will resume in the middle of February, but expect a stream or two in January as well, since I need to wind down during exams."
+			"Regular streaming will resume late February / early March, but expect a stream or two in January as well, since I need to wind down during exams."
 		]
 	]
 }
