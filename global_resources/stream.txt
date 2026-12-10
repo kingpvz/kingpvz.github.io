@@ -7,7 +7,8 @@
 	"coming": [
 		["MOUSE: PI For Hire", "FPS"],
 		["Endacopia", "Adventure"],
-		["Vampire Survivors", "RPG"]
+		["Vampire Survivors", "RPG"],
+		["(if i ever find the motivation again) Building an Instant Messenger from Scratch --speedrun --noai", "Programming"]
 	],
 	"schedule": [
 		[
